@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "465903025948",
+    "project_id": "proai-c5379",
+    "storage_bucket": "proai-c5379.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:465903025948:android:50212175b0255d023284d9",
+        "android_client_info": {
+          "package_name": "com.example.pro"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA2lybPzg2vtxz_OLdQmmTq7364x7EGuMY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
